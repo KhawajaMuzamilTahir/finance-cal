@@ -1,0 +1,19 @@
+﻿@model finance_cal.Models.LoanModel
+@{
+    ViewData["Title"] = "Calculation Result";
+}
+
+<h2>Loan Calculation Result</h2>
+
+<p><strong>Loan Amount:</strong> $@Model.LoanAmount.ToString("F2")</p>
+<p><strong>Annual Interest Rate:</strong> @Model.InterestRate.ToString("F2")%</p>
+<p><strong>Loan Term:</strong> @Model.LoanTerm years</p>
+
+<hr />
+
+<p><strong>Monthly Payment:</strong> $@Model.MonthlyPayment.ToString("F2")</p>
+<p><strong>Total Payment:</strong> $@Model.TotalPayment.ToString("F2")</p>
+<p><strong>Total Interest:</strong> $@Model.TotalInterest.ToString("F2")</p>
+
+<br />
+<a href="/Loan/Index" class="btn btn-secondary">Back</a>

@@ -1,0 +1,23 @@
+﻿@model finance_cal.Models.LoanModel
+@{
+    ViewData["Title"] = "Loan Calculator";
+}
+
+<h2>Loan Calculator</h2>
+
+<form asp-action="Index" method="post">
+    <div>
+        <label>Loan Amount ($)</label>
+        <input asp-for="LoanAmount" class="form-control" />
+    </div>
+    <div>
+        <label>Annual Interest Rate (%)</label>
+        <input asp-for="InterestRate" class="form-control" />
+    </div>
+    <div>
+        <label>Loan Term (Years)</label>
+        <input asp-for="LoanTerm" class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Calculate</button>
+</form>
